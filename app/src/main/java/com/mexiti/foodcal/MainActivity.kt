@@ -6,17 +6,19 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import com.mexiti.foodcal.ui.screens.FoodsApp
+import com.mexiti.foodcal.ui.screens.MoneyApp
 import com.mexiti.foodcal.ui.theme.FoodAppTheme
 import com.mexiti.foodcal.viewModel.DailyFoodVM
+import com.mexiti.foodcal.viewModel.MoneyVM
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            val dailyFoodVM: DailyFoodVM by viewModels()
+            val moneyVM: MoneyVM by viewModels()
             FoodAppTheme {
-                FoodsApp(dailyFoodVM)
+                MoneyApp(moneyVM)
             }
         }
     }
